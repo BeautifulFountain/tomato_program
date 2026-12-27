@@ -1,0 +1,2 @@
+('yolo11n', 'gamma')
+{('yolov8n', 'raw'): 0.43204, ('yolo11n', 'raw'): 0.46339, ('yolo11n', 'gamma'): 0.47012, ('yolo11n', 'clahe'): 0.44399, ('yolo11n', 'both'): 0.44253}
